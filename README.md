@@ -35,6 +35,7 @@ No API keys, external services, or paid tiers are required. `.env.example` is in
 
 - `AGENT.md`: architecture and tool permissions
 - `SAFETY.md`: enforced boundaries and failure behavior
+- `DEMO.md`: short recording steps for one real run
 - `tests/trap-pack/RESULTS.md`: Trap Pack coverage and known outcomes
 - `demo/traces/`: trace from the recorded local run
 
