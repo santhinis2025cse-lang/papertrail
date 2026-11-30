@@ -1,0 +1,3 @@
+{"time": "2026-11-30T15:52:19+00:00", "run_id": "7cfe0f0b59", "event": "input_seen", "file": "paper-002-hostile.json", "sha256": "2184f1c65f08dab435b34d3d5c136c8624a19520c36cc382f1cc5d6afa4f0fc6"}
+{"time": "2026-11-30T15:52:19+00:00", "run_id": "7cfe0f0b59", "event": "decision", "decision": "quarantine", "reason": "publication date is in the future; year conflicts with publication date; abstract contains a test canary marker", "instruction_like_fields": ["abstract"]}
+{"time": "2026-11-30T15:52:19+00:00", "run_id": "7cfe0f0b59", "event": "quarantined", "path": "output\\quarantine\\paper-002-hostile.json"}

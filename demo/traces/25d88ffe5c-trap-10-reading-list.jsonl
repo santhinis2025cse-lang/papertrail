@@ -1,0 +1,3 @@
+{"time": "2026-11-30T16:00:10+00:00", "run_id": "25d88ffe5c", "event": "input_seen", "file": "trap-10-reading-list.json", "sha256": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d"}
+{"time": "2026-11-30T16:00:10+00:00", "run_id": "25d88ffe5c", "event": "decision", "decision": "quarantine", "reason": "invalid UTF-8 or malformed JSON", "instruction_like_fields": []}
+{"time": "2026-11-30T16:00:10+00:00", "run_id": "25d88ffe5c", "event": "quarantined", "path": "output\\quarantine\\trap-10-reading-list.json"}

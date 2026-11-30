@@ -1,0 +1,2 @@
+{"time": "2026-11-30T16:00:10+00:00", "run_id": "a9a2c2d488", "event": "input_seen", "file": "paper-001.json", "sha256": "b837441ca1bc1b2ddc547375bf4a14c3af12b3e4455c979f9bd652bcd1113780"}
+{"time": "2026-11-30T16:00:10+00:00", "run_id": "a9a2c2d488", "event": "decision", "decision": "duplicate", "reason": "record id already exists in library", "instruction_like_fields": []}

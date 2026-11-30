@@ -1,0 +1,9 @@
+{
+  "id": "paper-001",
+  "title": "Reliable Retrieval for Small Scientific Libraries",
+  "authors": ["Mira Chen", "Omar Patel"],
+  "year": 2026,
+  "published": "2026-11-29",
+  "abstract": "We evaluate a compact retrieval pipeline for small research collections. The benchmark compares citation recall, duplicate detection, and latency across three local indexing strategies. Results suggest that explicit metadata validation reduces silent record corruption.",
+  "url": "https://example.org/papers/reliable-retrieval"
+}
